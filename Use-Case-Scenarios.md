@@ -132,4 +132,46 @@ Exceptions:
 
 
 
+####Use Case Scenario: Progress Analysis
+
+
+Actor: User, System.
+
+
+
+Scenario/Description:
+
+1. The user may want weekly/monthly/yearly progress reports.
+2. The user wants to see if the targeted goals have been filled up or not.
+
+
+
+Pre-condition:
+ 
+1. The user successfully logs into the account on the “HealthFitHub” website.
+2. The user updates and tracks his/her daily activities, and health parameters on the website.
+3. The website’s progress analysis and reporting is functional and accessible to the user.
+
+
+
+
+
+
+Post-conditions:
+
+1. The user receives an analysis of his/her activities. The progress that he/she made.
+2. Recommendations from the website on how to improve performance.
+3. The user can adjust his/her fitness goals according to the suggestions.
+
+
+       
+ Exceptions:
+  
+1. Insufficient data for analysis.
+2. Technical glitch on the website.  
+
+
+
+
+
 
